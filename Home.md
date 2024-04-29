@@ -1,6 +1,10 @@
 Welcome to the crews_springserver wiki!
 
 
-1. Introduce our service
+1. Introduction
 
-2. C
+2. Functions
+
+3. User Manual
+
+4. Developer Manual
